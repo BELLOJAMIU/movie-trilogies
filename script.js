@@ -150,6 +150,15 @@ const trilogies = [
       {title: "The Godfather Part II ", imdb: 9.0, rt: 96, letterboxd: 4.6},
       {title: "The Godfather Part III", imdb: 7.5, rt: 68, letterboxd: 3.5}
     ]
+  },
+    {
+    name: "Sergio Leone's Dollars Trilogy (also known as the Man with No Name Trilogy)",
+    poster: "IMAGES/Dollars Trilogy.jpg",
+    movies: [
+      {title: "A Fistful of Dollars", imdb: 7.9, rt: 98, letterboxd: 4.0},
+      {title: "For a Few Dollars More ", imdb:8.2, rt: 92, letterboxd: 4.3},
+      {title: "The Good, the Bad and the Ugly", imdb: 8.8, rt: 92, letterboxd: 4.5}
+    ]
   }
 ];
 
